@@ -1,0 +1,32 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="imersoGradient" x1="170" y1="120" x2="610" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B824F5"/>
+      <stop offset="0.58" stop-color="#5B45F3"/>
+      <stop offset="1" stop-color="#1BC6E9"/>
+    </linearGradient>
+    <linearGradient id="imersoStem" x1="230" y1="250" x2="300" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7B2FF2"/>
+      <stop offset="0.52" stop-color="#D63FE7"/>
+      <stop offset="1" stop-color="#FF7A3A"/>
+    </linearGradient>
+    <linearGradient id="taglineGradient" x1="220" y1="695" x2="640" y2="695" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8B2CF5"/>
+      <stop offset="1" stop-color="#2E8DFF"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="285" cy="165" r="44" fill="url(#imersoGradient)"/>
+  <path d="M248 264C248 239.147 268.147 219 293 219C317.853 219 338 239.147 338 264V458C338 495.556 368.444 526 406 526H448C477.823 526 502 550.177 502 580C502 609.823 477.823 634 448 634H402C317.499 634 249 565.501 249 481V264H248Z" fill="url(#imersoStem)"/>
+
+  <path d="M361 234C361 203.072 395.964 184.751 421.621 202.051L602.621 324.051C625.139 339.215 624.945 372.378 602.251 387.278L420.251 506.778C394.425 523.742 360 505.179 360 474.278V234H361Z" fill="url(#imersoGradient)"/>
+
+  <path d="M445 305C486.421 305 520 335.526 520 373.182C520 392.468 511.16 409.895 497 422.215V455C497 460.523 492.523 465 487 465C484.574 465 482.23 464.118 480.406 462.517L457.035 441.998C453.16 442.896 449.116 443.364 445 443.364C403.579 443.364 370 412.838 370 375.182C370 337.526 403.579 305 445 305Z" fill="white"/>
+  <rect x="420" y="356" width="12" height="30" rx="6" fill="#5B45F3"/>
+  <rect x="444" y="340" width="12" height="54" rx="6" fill="#5B45F3"/>
+  <rect x="468" y="354" width="12" height="34" rx="6" fill="#4B7BF8"/>
+
+  <text x="150" y="690" font-family="Poppins, Avenir, Helvetica, Arial, sans-serif" font-size="128" font-weight="700" letter-spacing="1" fill="#04083A">imerso</text>
+  <text x="151" y="741" font-family="Poppins, Avenir, Helvetica, Arial, sans-serif" font-size="40" font-weight="600" letter-spacing="8" fill="#141A44">TURN </text>
+  <text x="255" y="741" font-family="Poppins, Avenir, Helvetica, Arial, sans-serif" font-size="40" font-weight="600" letter-spacing="8" fill="url(#taglineGradient)">SCROLLING INTO FLUENCY</text>
+</svg>
